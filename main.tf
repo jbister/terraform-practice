@@ -9,5 +9,5 @@ terraform {
 
 resource "local_file" "first_file" {
   filename = "${path.module}/hello.txt"
-  content  = "Hello from Terraform. I created this using infrastructure as code."
+  content  = "This file was upadated from a Git branch before makinga pull request."
 }
